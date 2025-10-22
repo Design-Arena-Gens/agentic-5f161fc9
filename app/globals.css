@@ -1,0 +1,33 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, Noto Sans, 'Apple Color Emoji', 'Segoe UI Emoji'; color: #0f172a; background: #f8fafc; }
+.container { max-width: 1000px; margin: 0 auto; padding: 16px; }
+.app-header { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.app-header h1 { margin: 0; font-size: 22px; }
+.app-header p { margin: 0; color: #475569; }
+.app-footer { margin-top: 40px; color: #64748b; font-size: 12px; text-align: center; }
+
+.card { background: white; border-radius: 14px; box-shadow: 0 10px 30px rgba(2,6,23,0.08); padding: 18px; }
+.button { appearance: none; border: 0; background: #0ea5e9; color: white; padding: 10px 14px; border-radius: 10px; cursor: pointer; font-weight: 600; }
+.button.secondary { background: #e2e8f0; color: #0f172a; }
+.button.ghost { background: transparent; color: #0f172a; }
+.input { width: 100%; padding: 12px 14px; border: 1px solid #e2e8f0; border-radius: 10px; background: white; }
+.row { display: flex; gap: 10px; align-items: center; }
+.stack { display: grid; gap: 12px; }
+
+.chips { display: flex; gap: 8px; flex-wrap: wrap; }
+.chip { background: #e2e8f0; color: #0f172a; padding: 4px 10px; border-radius: 999px; font-size: 12px; }
+
+.swiper { position: relative; width: 100%; height: 70vh; max-height: 520px; }
+.swiper-deck { position: relative; width: 100%; height: 100%; }
+.swipe-card { position: absolute; inset: 0; touch-action: none; }
+.swipe-actions { display: flex; justify-content: center; gap: 12px; margin-top: 12px; }
+
+.chat { display: grid; gap: 10px; margin-bottom: 14px; }
+.msg { display: inline-flex; padding: 8px 12px; border-radius: 12px; max-width: 85%; }
+.msg.user { background: #0ea5e9; color: white; margin-left: auto; }
+.msg.assistant { background: #e2e8f0; color: #0f172a; }
+
+@media (max-width: 640px) {
+  .app-header { flex-direction: column; align-items: flex-start; gap: 6px; }
+  .swiper { height: 62vh; }
+}
